@@ -14,7 +14,7 @@ const PORT= process.env.PORT || 5001
 //middlewares
 
 app.use(cors({
-    origin: "http://thinkboard-rho.vercel.app"
+    origin: "*"
 }))
 
 app.use(express.json());
