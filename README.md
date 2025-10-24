@@ -18,7 +18,6 @@ A full-stack note-taking application built with MongoDB, Express.js, React, and 
 - React 19
 - React Router
 - Tailwind CSS
-- DaisyUI
 - Lucide React (Icons)
 - Axios (HTTP Client)
 - React Hot Toast (Notifications)
